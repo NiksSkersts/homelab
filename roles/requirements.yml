@@ -1,0 +1,29 @@
+---
+
+roles:
+  - name: linux_baseline
+    src: https://github.com/NiksSkersts/ansible-roles-linux-baseline.git
+    scm: git
+    version: main
+
+  - name: ufw
+    src: https://github.com/NiksSkersts/ansible-roles-ufw.git
+    scm: git
+    version: main
+
+  - name: zabbix_release
+    src: https://github.com/NiksSkersts/ansible-roles-zabbix-release.git
+    scm: git
+    version: main
+
+  - name: zabbix_proxy
+    src: https://github.com/NiksSkersts/ansible-roles-zabbix-proxy.git
+    scm: git
+    version: main
+
+  - name: zabbix_agent
+    src: https://github.com/NiksSkersts/ansible-roles-zabbix-agent.git
+    scm: git
+    version: main
+
+
